@@ -3,7 +3,7 @@ import { parseArticle } from '@/lib/article';
 const body = `
 You sit down for the match, the first half is tense, and then it happens: the picture freezes, a small circle starts to turn, and the commentary goes on without you. Anyone who has watched live television over the internet knows the feeling. It is called buffering, and it is the single most common complaint about IPTV.
 
-The good news is that buffering is rarely a mystery. It has a limited number of causes, they can be tested one after another, and most of them are fixed in minutes without any technical skill. This guide goes through them in a sensible order, so you stop guessing and start eliminating. It is written for people who use Zenora IPTV, or ZenoraIPTV as many type it, but the logic holds for every IPTV service on any device.
+The good news is that buffering is rarely a mystery. It has a limited number of causes, they can be tested one after another, and most of them are fixed in minutes without any technical skill. This guide goes through them in a sensible order, so you stop guessing and start eliminating. It is written for people who use Zenora IPTV, but the logic holds for every IPTV service on any device.
 
 ![The three places where buffering starts: connection, device and channel](/images/blog/zn-fig-buffering.webp)
 
