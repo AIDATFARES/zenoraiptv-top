@@ -1,0 +1,54 @@
+/* Zenora IPTV design tokens: deep petrol blue, solid warm rose main with sand accent, 6-12px corners */
+:root {
+  --bg: #0b2230;
+  --bg-2: #0f2d3d;
+  --bg-3: #14384a;
+  --panel: #123446;
+  --panel-2: #174055;
+  --surface: rgba(17, 47, 64, 0.6);
+  --surface-2: rgba(23, 64, 85, 0.65);
+  --border: rgba(200, 225, 235, 0.13);
+  --border-strong: rgba(200, 225, 235, 0.26);
+
+  --text: #f3efe8;
+  --text-2: #d3dde0;
+  --muted: #a3b9c3;
+
+  --c1: #f0708f;        /* rose */
+  --c1-deep: #a63a58;
+  --c2: #e6d2a8;        /* sand */
+  --c3: #f1e4c6;        /* light sand */
+  --c3-soft: #f6eedb;
+  --ink: #0b2230;
+  --wa: #25d366;
+  --wa-hover: #3ee07c;
+  --danger: #ff9b9b;
+  --warn: #fbbf24;
+
+  --grad: #f0708f;
+  --grad-warm: #f0708f;
+  --grad-text: linear-gradient(#f1e4c6, #f1e4c6);
+  --shadow: 0 8px 24px -16px rgba(0, 0, 0, 0.6);
+  --glow: none;
+  --lift: 0 12px 28px -18px rgba(0, 0, 0, 0.7);
+
+  --font-body: var(--font-body-face), system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: var(--font-head), var(--font-body);
+
+  --r-xs: 4px;
+  --r-sm: 6px;
+  --r: 8px;
+  --r-lg: 12px;
+  --r-pill: 999px;
+
+  --container: 1200px;
+  --gutter: 20px;
+  --header-h: 72px;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur: 0.65s;
+  --dur-fast: 0.2s;
+
+  color-scheme: dark;
+}

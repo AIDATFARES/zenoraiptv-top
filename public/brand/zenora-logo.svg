@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="64" viewBox="0 0 260 64">
+  <g>
+  <rect width="64" height="64" rx="14" fill="#f0708f"/>
+  <path d="M16 18h32v7L26 43h22v7H16v-7l22-18H16z" fill="#0b2230"/>
+  <circle cx="48" cy="17" r="4.5" fill="#e6d2a8"/></g>
+  <text x="76" y="43" font-family="Libre Franklin, Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#f3efe8">Zenora</text>
+  <rect x="190" y="18" width="62" height="30" rx="6" fill="#f0708f"/>
+  <text x="221" y="40" text-anchor="middle" font-family="Libre Franklin, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#0b2230">IPTV</text>
+</svg>
